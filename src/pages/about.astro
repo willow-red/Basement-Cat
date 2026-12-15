@@ -1,0 +1,39 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { Image } from "astro:assets";
+import aboutPic from "../assets/AboutPic.png"
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>About Basement Cat</h1>
+			<h2>What is the point of Basement Cat?</h2>
+			<p>Basement Cat is a blog about the Seattle queer, furry, and DIY life. The rave scene is of particular interest and was a major point of
+				inspiration for the site's creation. The goal of the site is for community members to share their experiences, knowledge, ideas, and events! Also just
+				having a niche website hub is really great for the soul, we think. Personal and community websites are PUNK!!
+			</p>
+			<h2>Webmaster and Author</h2>
+			<Image src={aboutPic} alt="A headshot of a fursuit of a black cat with red hair, eyes, and facial features." class="sm:size-60 md:size-80 xl:size-100 float-right"/>
+			<p>
+				Hi, I'm Velveteen (also known as Velvet, Red Velvet, and/or Red) and I own the Basement Cat IP. I started this blog because I wanted a place to share my adventures in the
+				big city of Seattle. I also just like writing, taking photos, and web development.
+			</p>
+			<ul>
+				<li><strong>Name:</strong> Velveteen</li>
+				<li><strong>Species:</strong> Cat</li>
+				<li><strong>Colors:</strong> Black, red, and white</li>
+				<li><strong>Likes:</strong> Raves, coffee, art, sushi</li>
+			</ul>
+		</main>
+		<Footer />
+	</body>
+</html>

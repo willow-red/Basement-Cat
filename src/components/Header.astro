@@ -1,0 +1,42 @@
+---
+import HeaderLink from "./HeaderLink.astro";
+import { Image } from "astro:assets";
+import catLogo from "../assets/catLogo.png"
+---
+
+<header>
+  <div class="p-6 flex items-center justify-center">
+      <a href="/"><Image src={catLogo} alt="Basement Cat" class="size-50"/></a>
+  </div>
+</header>
+<nav>
+  <ul class="flex flex-row flex-wrap justify-center justify-items-center p-4 ">
+    <li>
+      <HeaderLink href="/">Home</HeaderLink>
+    </li>
+    <li>
+      <HeaderLink href="/blog">Blog</HeaderLink>
+    </li>
+    <li>
+      <HeaderLink href="/about">About</HeaderLink>
+    </li>
+  </ul>
+</nav>
+
+<style>
+  @reference "tailwindcss";
+  header {
+    background-color: var(--black);
+  }
+  h2 a {
+    text-decoration: none;
+  }
+  li {
+    font-family: var(--font-machine-company);
+    @apply mx-6 text-xl tracking-widest;
+  }
+  nav{
+    background-color: var(--black);
+    box-shadow: 0px 2px 8px black;
+  }
+</style>
