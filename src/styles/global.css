@@ -33,6 +33,10 @@ main {
 	box-shadow: 10px 0px 10px black, -10px 0px 10px black;
 	@apply py-8 px-12;
 }
+header{
+	background-image: url(../assets/brickBG.jpg);
+	background-size: contain;
+}
 h1 {
 	font-family: var(--font-dabre-grunge);
 	font-weight: 700;
